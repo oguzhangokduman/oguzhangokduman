@@ -36,7 +36,7 @@ I build software that runs real businesses, using an agent-orchestrated workflow
 
 ### Currently
 
-Currently: Open to remote AI automation & full-stack engineering roles.
+Open to remote AI automation & full-stack engineering roles.
 
 ### Connect
 
