@@ -1,53 +1,45 @@
 # Hi, I'm Oğuzhan 👋
 
-**AI Agent & Automation Engineer** with a mechatronics engineering background, and co-founder of the software agency **Artiwire** (since 2021). I build agent workflows that run reliably: deterministic data pipelines, multi-model orchestration and automation with human approval gates.
+**AI Automation & Full-Stack Developer** | **Co-Founder of Elevatora & Artiwire**
+
+I build software that runs real businesses, using an agent-orchestrated workflow (Claude Code, Codex, Gemini) from spec and tests to deployment. Final-year Mechatronics, Robotics and Automation Engineering student (Istanbul Commerce University); earlier took a hardware product from prototype to mass production at Güçmatik.
 
 ---
 
-### What I build
+### Projects
 
-- **Multi-model orchestration:** LangGraph state machines with cross-model review, automatic failover between providers and deterministic validation.
-- **Web automation:** Playwright automation on persistent browser profiles, with DOM read-back checks and explicit human authorization before anything is sent.
-- **Deterministic data pipelines:** Plain Python collection, filtering and SQLite storage; LLM calls only where reasoning is actually needed.
-- **Local + cloud setups:** Local background workers that sync state to cloud dashboards over signed-token handshakes, without opening inbound ports.
+#### [Elevatora](https://elevatora.com) — Vertical ERP for the elevator industry *(Co-Founder, Jan 2024 – Present)*
+*Private codebase — demo on request*
+- **Products:** **SAHA** (maintenance contracts, periodic maintenance, faults, installation projects, technician mobile forms with QR) and **İMALAT** (quotes, BOM, materials, production stations, stock and costing).
+- **AI assistant:** Built-in natural-language assistant used by live customers to get their work done over their ERP data.
+- **Architecture & scale:** Isolated per-customer installation and database; as of July 2026, live installations held **771 registered elevators**, **944 tracked projects**, and **1,279 prepared quotes**.
+- **Incubation:** Graduate of the BTM incubation programme (2024, 1st term).
 
----
-
-### Featured systems
-
-#### Startup Factory — autonomous venture research engine
-*Private repository — source available on request*
-- **Problem:** Unconstrained LLM research produces hallucinated financials, uncontrolled API cost and unverified output.
-- **Built:** LangGraph state machine with SQLite checkpointing (43 core modules) and cross-model critique (Codex CLI / Gemini). Capital limits and cash-flow scenarios are computed in deterministic Python, not by the model.
-- **Results:** 187 backend (`pytest`) and 62 frontend tests passing; 56 curated opportunities and 27 decision dossiers; deployed on Render with Neon Postgres.
-
-#### Job Hunter — grounded sourcing & tracking pipeline
-*Private repository — source available on request*
-- **Problem:** Opportunity sourcing is scattered across dozens of boards, and LLM-written text tends to invent qualifications.
-- **Built:** Python collectors for 30 sources and public ATS APIs (Greenhouse, Ashby, Lever) into SQLite; rule-based scoring; drafts grounded in a fixed CV and verified answer bank, checked by a second model for fabrication; reply tracking with a local dashboard. Nothing is sent without human approval.
-- **Results:** 159 tests passing; 1,480+ postings indexed.
+#### [Artiwire](https://artiwire.com) — Software agency *(Co-Founder, Apr 2021 – Present)*
+- Co-founded the agency and led software development for web, e-commerce, CRM, and custom software projects for Turkish companies (including BaskıHanem and Kripto Kılavuz).
 
 ---
 
 ### Open source
 
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent):** [PR #149434](https://github.com/NousResearch/hermes-agent/pull/149434) (open) — *fix(windows): resolve runtime dir persistence, launcher parity, and dead update locks*.
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent):** [PR #149434](https://github.com/NousResearch/hermes-agent/pull/149434) (open) — *fix(windows): preserve runtimeDir in stamps, desktop PATH, and unstamped stores*
+- **[oguzhangokduman/hermes-antigravity-oauth](https://github.com/oguzhangokduman/hermes-antigravity-oauth):** `npx hermes-antigravity-oauth` — run Hermes Agent on a Google Antigravity plan via the `agy` CLI (one sign-in, no API key).
 
 ---
 
 ### Tech stack
 
-- **Languages:** Python, TypeScript, Node.js, PHP
-- **Agents & automation:** LangGraph, Playwright, Codex CLI, Gemini
-- **Web & cloud:** Next.js, React, SQLite, Postgres (Neon), MySQL, Render, Docker, AWS
+- **Languages & Web:** Python, PHP (CodeIgniter 4), TypeScript / JavaScript, React, SQL, Git
+- **AI & Automation:** Claude Code, Codex, Gemini, MCP, multi-agent workflows, REST APIs
 
 ---
 
 ### Currently
 
-Open to remote AI agent & automation engineering roles.
+Currently: Open to remote AI automation & full-stack engineering roles.
 
 ### Connect
 
-- **Email:** oguzhan.gokduman@istanbulticaret.edu.tr
-- **LinkedIn:** [linkedin.com/in/oğuzhan-gökduman](https://www.linkedin.com/in/o%C4%9Fuzhan-g%C3%B6kduman/)
+- **Email:** [oguzhangokduman.business@gmail.com](mailto:oguzhangokduman.business@gmail.com)
+- **LinkedIn:** [linkedin.com/in/oguzhangokduman](https://www.linkedin.com/in/oguzhangokduman)
+- **Website:** [elevatora.com](https://elevatora.com)
